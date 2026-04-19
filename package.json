@@ -1,0 +1,74 @@
+{
+  "name": "markdown-mixed-font",
+  "displayName": "Markdown Mixed-Font Editor",
+  "description": "Edit Markdown prose in a proportional font while tables, code blocks, and inline code stay monospace.",
+  "version": "0.1.0",
+  "publisher": "bulldog-news",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Formatters",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Markdown Mixed-Font Editor",
+      "properties": {
+        "markdownMixedFont.proportionalFont": {
+          "type": "string",
+          "default": "-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif",
+          "description": "CSS font-family stack used for prose in Markdown files. Applied to [markdown] editor.fontFamily when setBaseFont is enabled."
+        },
+        "markdownMixedFont.monospaceFont": {
+          "type": "string",
+          "default": "Menlo, Monaco, 'Courier New', monospace",
+          "description": "CSS font-family stack used for width-sensitive elements (tables, code blocks, inline code)."
+        },
+        "markdownMixedFont.widthSensitiveElements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "tables",
+              "fencedCode",
+              "indentedCode",
+              "inlineCode"
+            ]
+          },
+          "default": [
+            "tables",
+            "fencedCode",
+            "indentedCode",
+            "inlineCode"
+          ],
+          "uniqueItems": true,
+          "description": "Which Markdown elements to render in the monospace font."
+        },
+        "markdownMixedFont.setBaseFont": {
+          "type": "boolean",
+          "default": true,
+          "description": "If true, the extension writes proportionalFont into the [markdown] editor.fontFamily setting on activation and when the setting changes."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.100.0",
+    "typescript": "^5.4.0"
+  }
+}
