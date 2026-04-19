@@ -11,6 +11,10 @@
     "Formatters",
     "Other"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rlwhuang/bulldog-news.git"
+  },
   "activationEvents": [
     "onLanguage:markdown"
   ],
@@ -69,6 +73,7 @@
     "@types/markdown-it": "^14.1.2",
     "@types/node": "^20.11.0",
     "@types/vscode": "^1.100.0",
+    "@vscode/vsce": "^3.9.1",
     "typescript": "^5.4.0"
   }
 }
