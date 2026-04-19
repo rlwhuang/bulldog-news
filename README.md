@@ -1,5 +1,7 @@
 # Markdown Mixed-Font Editor
 
+**Created with Claude Opus 4.6. **
+
 Edit Markdown in a proportional (serif/sans-serif) font for comfortable prose reading, while tables, code blocks, and inline code are automatically rendered in a monospace font so column alignment holds.
 
 This is **not** a WYSIWYG editor. Markdown symbols (`#`, `*`, `|`, etc.) remain visible as literal text. The extension only re-fonts width-sensitive regions.
