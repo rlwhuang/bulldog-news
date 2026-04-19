@@ -3,7 +3,7 @@
   "displayName": "Markdown Mixed-Font Editor",
   "description": "Edit Markdown prose in a proportional font while tables, code blocks, and inline code stay monospace.",
   "version": "0.1.0",
-  "publisher": "bulldog-news",
+  "publisher": "rlwhuang",
   "engines": {
     "vscode": "^1.100.0"
   },
